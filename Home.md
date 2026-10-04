@@ -2,7 +2,7 @@
 
 A human-first Markdown wireframe language for AI coding agents, plus the toolkit around it: parser, linter, HTML and SVG renderers, A2UI / json-render exporters, an MCP server and a CLI.
 
-![A login screen drawn from a .ui.md file](images/login-form-sketch.png)
+![A login screen drawn from a .ui.md file](images/md-ui-dsl-banner.png)
 
 Repository: https://github.com/dubzrn/markdown-ui-dsl · Packages: [@vrillabs on npm](https://www.npmjs.com/~vrillabs)
 
