@@ -1,0 +1,1 @@
+*Powered by / Built upon technology developed by VRIL LABS (VLABS, LLC). Original work available at https://vril.li* · Licensed under the [VRIL LABS Open Source License v1.0](https://github.com/dubzrn/markdown-ui-dsl/blob/main/LICENSE)
